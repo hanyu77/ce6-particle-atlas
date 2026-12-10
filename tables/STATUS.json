@@ -1,0 +1,17 @@
+{
+  "state": "COMPLETE_ATLAS",
+  "cohort": {
+    "B": 23131,
+    "C": 13480,
+    "D": 10212,
+    "E": 174848
+  },
+  "selected": {
+    "B": 36,
+    "C": 31,
+    "D": 30,
+    "E": 36
+  },
+  "label_modified": false,
+  "method": "archived psi_mc and native convex-corner R; native mesh replay; quality selection not random"
+}
